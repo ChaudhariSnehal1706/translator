@@ -10,7 +10,12 @@
   "dependencies": {
     "next": "16.0.10",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-dom": "19.2.1",
+    "tesseract.js": "^5.0.4",
+    "pdf-parse": "^1.1.1",
+    "pdfjs-dist": "^4.0.379",
+    "pdf-lib": "^1.17.1",
+    "jspdf": "^2.5.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
